@@ -1,0 +1,8 @@
+/* 文章里手写目录用的锚点：不占行高，跳转后标题正好停在固定导航栏下沿
+   （导航栏高度 - 标题的上外边距），与主题侧边栏目录的定位一致 */
+.markdown-body a[id] {
+  display: block;
+  height: 0;
+  overflow: hidden;
+  scroll-margin-top: calc(var(--navbar-height, 4rem) - 2rem);
+}
